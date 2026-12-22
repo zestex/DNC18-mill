@@ -1,0 +1,18 @@
+# Feeds & Speeds
+
+Starting conservative and adjusting from there.
+
+## Aluminum (6061)
+| Tool | RPM | Feed (mm/min) | Depth of cut | Notes |
+|------|-----|---------------|--------------|-------|
+| 1/4" 3-flute | 8000 | 200 | 0.5 mm | Works well so far |
+
+## Softwood
+| Tool | RPM | Feed (mm/min) | Depth of cut | Notes |
+|------|-----|---------------|--------------|-------|
+| 1/4" 2-flute | 12000 | 400 | 2 mm | Clean cuts |
+
+## Rules of thumb I’m using
+- Start slow and shallow
+- Watch chip color and sound
+- Better to go too slow than break a tool
