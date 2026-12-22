@@ -16,6 +16,7 @@ If you're buying a DNC, get the lifting equipment in place before delivery. If y
 
 ## First steps
 I'm pretty comfortable using Fusion 360 for modelling for 3D prints so used that. The manufacturing space was new to me but fairly easy to pick up.
+
 First project was a razor stand shaped like the cylinder from a revolver. To mill that I needed to hold round stock vertically, so first side project was a plate to mount the 3 jaw chuck from my lathe. That went pretty well as it's removing material from the top of a plate.
 
 One thing I hadn't appreciated is how fast the mill moves. On a manual mill I was happy spraying cutting oil onto the workpiece - no way with the big machine in independent motion.
