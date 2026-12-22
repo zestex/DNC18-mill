@@ -1,9 +1,9 @@
 # Getting Started
 
 ## Machine basics
-- Model: *(add yours)*
-- Controller: *(add yours)*
-- Software: *(Fusion 360, Carbide Create, etc.)*
+- Model: Warco DNC18 https://warco.co.uk/products/warco-dnc18-cnc-milling-machine-r8-1
+- Controller: FOINNC https://github.com/foinnc/M350/releases
+- Software: Fusion360 mach3 post processor
 
 ## First things I did
 1. Level the bed / tram the spindle
