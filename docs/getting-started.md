@@ -25,4 +25,9 @@ To mill the stand I needed to hold round stock vertically, so first side project
 
 One thing I hadn't appreciated is how fast the mill moves. On a manual mill I was happy spraying cutting oil onto the workpiece - no way with the big machine in independent motion.
 
-First upgrade was adding coolant.
+First upgrade was adding coolant. My mill lives in an unheated garage so I chose oil rather than water based coolant. I chose the Warco Neatcut system https://warco.co.uk/collections/coolant-systems-1/products/independent-coolant-system
+
+I started off with 10 litres of oil but didn't realise that there was a drain inside the back of the stand. Another lot of oil, new pipe and fittings and a new adjustable head and I had a system.
+
+Next problem was that in the cold of my garage the oil was too viscous. I added a homebrew heating belt to the outside of the oil resevoir.
+
