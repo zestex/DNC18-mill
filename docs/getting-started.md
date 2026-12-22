@@ -2,7 +2,7 @@
 
 ## Machine basics
 - Model: Warco DNC18 https://warco.co.uk/products/warco-dnc18-cnc-milling-machine-r8-1
-- Controller: FOINNC https://github.com/foinnc/M350/releases
+- Controller: FOINNC M340 https://github.com/foinnc/M350/releases
 - Software: Fusion360 mach3 post processor
 
 ## First things I did
