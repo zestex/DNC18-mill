@@ -13,3 +13,11 @@ Solution was to buy a Mini Pallet Truck 450x900mm 2500kg https://www.pallettruck
 After some fairly sketchy work with the engine hoist and blocks of wood I had the pallet truck under the base. It then became trivial (and much safer!) to move.
 
 If you're buying a DNC, get the lifting equipment in place before delivery. If you own a fork lift, even better.
+
+## First steps
+I'm pretty comfortable using Fusion 360 for modelling for 3D prints so used that. The manufacturing space was new to me but fairly easy to pick up.
+First project was a razor stand shaped like the cylinder from a revolver. To mill that I needed to hold round stock vertically, so first side project was a plate to mount the 3 jaw chuck from my lathe. That went pretty well as it's removing material from the top of a plate.
+
+One thing I hadn't appreciated is how fast the mill moves. On a manual mill I was happy spraying cutting oil onto the workpiece - no way with the big machine in independent motion.
+
+First upgrade was adding coolant.
