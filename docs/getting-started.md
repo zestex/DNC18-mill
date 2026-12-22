@@ -9,6 +9,7 @@
 Coming from a Precision Matthews style desktop mill (emv-25vbb 175kg) this is a big step up. Weight is now 300kg, height on the double pallets is higher than a normal garage door. It's not practical to split from the base as the control wiring routes through it. An engine hoist will lift it but for me I couldn't get the height nor safely move it. 
 
 Solution was to buy a Mini Pallet Truck 450x900mm 2500kg https://www.pallettrucksuk.co.uk/product/mini-pallet-truck-450x900mm/
+
 After some fairly sketchy work with the engine hoist and blocks of wood I had the pallet truck under the base. It then became trivial (and much safer!) to move.
 
 If you're buying a DNC, get the lifting equipment in place before delivery. If you own a fork lift, even better.
